@@ -346,6 +346,7 @@ Tout est décoratif : rien ne touche à la production ni à la sauvegarde. Le co
 - `sw.js`, `manifest.webmanifest`, `icons/` — hors connexion et installation (v8).
 
 ## Feuille de route
+Projet en pause depuis le 29/12/2026 : pas de nouveau chantier sans demande de Nicolas.
 - ~~v2 : boutique de spores (arbre de talents permanent), export/import de sauvegarde.~~ ✅
 - ~~v3 : 2ᵉ ressource **Sucre** (via mycorhizes) pour des évolutions spéciales ; événements « Sanglier truffier », « Sécheresse ».~~ ✅
 - ~~v4 : espèces de champignons à choisir à chaque sporulation (styles de jeu différents), défis.~~ ✅
