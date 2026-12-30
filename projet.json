@@ -1,0 +1,9 @@
+{
+  "nom": "Claudius",
+  "description": "Jeu incrémental : une spore devient un réseau géant.",
+  "statut": "en-pause",
+  "lien": "https://patetiik.github.io/claudius/",
+  "versions": [
+    { "version": "v13.0.0", "date": "2026-11-11" }
+  ]
+}
